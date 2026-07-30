@@ -239,12 +239,12 @@ const ListItem = React.forwardRef<
       <NavigationMenuLink
         render={<Link href={href || "#"} />}
         className={cn(
-          "block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground",
+          "block group select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-primary focus:bg-primary",
           className
         )}
       >
-        <div className="text-sm font-medium leading-none">{title}</div>
-        <div className="line-clamp-2 text-sm leading-snug text-muted-foreground mt-1">
+        <div className="text-sm font-medium leading-none text-primary group-hover:text-white transition-colors">{title}</div>
+        <div className="line-clamp-2 text-sm leading-snug text-primary/70 mt-1 group-hover:text-white/80 transition-colors">
           {children}
         </div>
       </NavigationMenuLink>

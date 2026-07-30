@@ -279,7 +279,7 @@ export default function Home() {
               </p>
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 text-white font-bold text-lg hover:text-primary/80 transition-colors group"
+                className="inline-flex items-center gap-2 text-white font-bold text-lg hover:text-secondary transition-colors group"
               >
                 Read More <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </Link>
