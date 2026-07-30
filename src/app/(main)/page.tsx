@@ -138,7 +138,7 @@ export default function Home() {
               alt={slide.title}
               className="absolute inset-0 w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-linear-to-r from-black/70 via-black/40 to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-r from-black/90 via-black/50 to-transparent" />
           </div>
         ))}
 
@@ -148,17 +148,18 @@ export default function Home() {
             <p className="text-white/80 text-lg md:text-xl mb-3 tracking-wide">
               {heroSlides[currentSlide].subtitle}
             </p>
-            <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-white leading-tight mb-8 font-heading">
-              <span className="bg-black/30 backdrop-blur-sm px-4 py-2 inline-block">
-                {heroSlides[currentSlide].title}
-              </span>
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight tracking-tighter mb-8 font-heading drop-shadow-2xl">
+              {heroSlides[currentSlide].title}
             </h1>
             <Button
               size="lg"
-              className="h-14 px-8 text-base font-semibold bg-white text-primary hover:bg-white border-0 border-l-[6px] border-l-secondary rounded-none shadow-xl shadow-secondary/30 transition-all duration-300 transform"
+              className="h-14 px-8 text-base font-bold bg-white text-primary hover:bg-primary hover:text-white border-none rounded-lg shadow-xl hover:shadow-primary/30 transition-all duration-300 transform group"
               render={<Link href={heroSlides[currentSlide].cta.href} />}
             >
-              {heroSlides[currentSlide].cta.label}
+              <span className="flex items-center gap-2">
+                {heroSlides[currentSlide].cta.label}
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </span>
             </Button>
           </div>
         </div>
@@ -204,8 +205,8 @@ export default function Home() {
                   <f.icon className="h-6 w-6" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-sm lg:text-base text-primary">{f.title}</h3>
-                  <p className="text-xs lg:text-sm text-zinc-500">{f.desc}</p>
+                  <h3 className="font-bold text-base lg:text-lg tracking-tight text-primary">{f.title}</h3>
+                  <p className="text-sm lg:text-base text-primary/70">{f.desc}</p>
                 </div>
               </div>
             ))}
@@ -230,7 +231,7 @@ export default function Home() {
               {/* Decorative bg pattern */}
               <div className="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M0%200h20v20H0z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.3%22%2F%3E%3C%2Fsvg%3E')]" />
               <div className="relative z-10">
-                <h2 className="text-3xl lg:text-4xl font-bold mb-4 font-heading">
+                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 tracking-tight font-heading">
                   Apply for Admission
                 </h2>
                 <p className="text-secondary font-semibold mb-4 text-lg">
@@ -265,7 +266,7 @@ export default function Home() {
                 <img src="/fevicon.png" alt="Kanjirowa crest" className="h-10 w-10 object-contain" />
                 <span className="text-white/70 font-medium tracking-wide text-lg">Kanjirowa National Secondary School</span>
               </div>
-              <h2 className="text-3xl lg:text-4xl font-bold text-primary/80 mb-6 font-heading">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white tracking-tight mb-6 font-heading">
                 About Our School
               </h2>
             </div>
@@ -299,8 +300,8 @@ export default function Home() {
                 <div className="h-16 w-16 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
                   <s.icon className="h-7 w-7" />
                 </div>
-                <h3 className="text-xl font-bold text-primary mb-3">{s.title}</h3>
-                <p className="text-zinc-500 text-sm leading-relaxed mb-6">
+                <h3 className="text-xl lg:text-2xl font-bold tracking-tight text-primary mb-3">{s.title}</h3>
+                <p className="text-primary/70 text-base leading-relaxed mb-6">
                   {s.desc}
                 </p>
                 <Link
@@ -322,7 +323,7 @@ export default function Home() {
         </div>
         <div className="relative z-10 container max-w-350 mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4 font-heading">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white tracking-tight mb-4 font-heading">
               Why Choose <span className="text-primary/80">Kanjirowa?</span>
             </h2>
             <p className="text-white/60 max-w-2xl mx-auto text-lg">
@@ -350,7 +351,7 @@ export default function Home() {
       <section className="w-full py-16 bg-white overflow-hidden">
         <div className="container max-w-7xl mx-auto px-6">
           <div className="mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-primary font-heading mb-3">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary tracking-tight font-heading mb-3">
               Our Collaborative Partners
             </h2>
             <div className="w-24 h-1 bg-secondary"></div>
@@ -376,7 +377,7 @@ export default function Home() {
            <a href="#video-tour" className="w-20 h-20 rounded-full border-2 border-white/80 hover:border-white hover:scale-110 flex items-center justify-center transition-all duration-300 group shadow-[0_0_30px_var(--primary)] mb-8">
               <Play className="w-8 h-8 text-white fill-transparent group-hover:fill-white transition-colors ml-1" />
            </a>
-           <h2 className="text-4xl md:text-5xl font-bold font-heading mb-6 tracking-tight text-white drop-shadow-lg">
+           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-heading mb-6 tracking-tight text-white drop-shadow-lg">
              Video Tour in <span className="text-secondary">Kanjirowa</span>
            </h2>
            <p className="text-white/80 text-lg md:text-xl font-medium max-w-3xl mx-auto leading-relaxed drop-shadow-md">
