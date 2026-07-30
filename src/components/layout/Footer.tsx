@@ -4,7 +4,7 @@ import { FaFacebook, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
 
 export function Footer() {
   return (
-    <footer className="w-full bg-slate-950 text-white/70">
+    <footer className="w-full bg-primary text-white/70">
       {/* Main Footer */}
       <div className="container max-w-350 mx-auto px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
@@ -17,29 +17,29 @@ export function Footer() {
             </div>
             <div className="space-y-3 text-sm">
               <div className="flex items-start gap-2">
-                <MapPin className="h-4 w-4 mt-0.5 text-blue-600 shrink-0" />
+                <MapPin className="h-4 w-4 mt-0.5 text-white shrink-0" />
                 <span>Koteshwor, Kathmandu, Nepal</span>
               </div>
               <div className="flex items-center gap-2">
-                <Phone className="h-4 w-4 text-blue-600 shrink-0" />
+                <Phone className="h-4 w-4 text-white shrink-0" />
                 <a href="tel:+977015100433" className="hover:text-white transition-colors">01-5100433, 01-5100479</a>
               </div>
               <div className="flex items-center gap-2">
-                <Mail className="h-4 w-4 text-blue-600 shrink-0" />
+                <Mail className="h-4 w-4 text-white shrink-0" />
                 <a href="mailto:kanjisl@mail.com.np" className="hover:text-white transition-colors">kanjisl@mail.com.np</a>
               </div>
             </div>
             <div className="flex gap-3 mt-6">
-              <a href="https://www.facebook.com/KanjirowaNationalSchool/" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-blue-800 transition-colors">
+              <a href="https://www.facebook.com/KanjirowaNationalSchool/" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
                 <FaFacebook className="h-4 w-4" />
               </a>
-              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-blue-800 transition-colors">
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
                 <FaInstagram className="h-4 w-4" />
               </a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-blue-800 transition-colors">
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
                 <FaTwitter className="h-4 w-4" />
               </a>
-              <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-blue-800 transition-colors">
+              <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" className="h-9 w-9 rounded-full bg-white/10 text-white flex items-center justify-center hover:bg-white hover:text-primary transition-colors">
                 <FaYoutube className="h-4 w-4" />
               </a>
             </div>
@@ -47,7 +47,7 @@ export function Footer() {
 
           {/* Column 2: Our Campus */}
           <div>
-            <h3 className="text-white font-bold text-base mb-6 pb-2 border-b-2 border-blue-800 inline-block">
+            <h3 className="text-white font-bold text-base mb-6 pb-2 border-b-2 border-primary inline-block">
               Our Campus
             </h3>
             <ul className="space-y-3 text-sm">
@@ -62,7 +62,7 @@ export function Footer() {
 
           {/* Column 3: Student Life */}
           <div>
-            <h3 className="text-white font-bold text-base mb-6 pb-2 border-b-2 border-blue-800 inline-block">
+            <h3 className="text-white font-bold text-base mb-6 pb-2 border-b-2 border-primary inline-block">
               Student Life
             </h3>
             <ul className="space-y-3 text-sm">
@@ -77,7 +77,7 @@ export function Footer() {
 
           {/* Column 4: Academics */}
           <div>
-            <h3 className="text-white font-bold text-base mb-6 pb-2 border-b-2 border-blue-800 inline-block">
+            <h3 className="text-white font-bold text-base mb-6 pb-2 border-b-2 border-primary inline-block">
               Academics
             </h3>
             <ul className="space-y-3 text-sm">

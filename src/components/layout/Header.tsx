@@ -22,7 +22,7 @@ export function Header() {
   return (
     <>
       {/* Top Contact Bar */}
-      <div className="hidden lg:block w-full bg-slate-950 text-white/80 text-sm">
+      <div className="hidden lg:block w-full bg-primary text-white/80 text-sm">
         <div className="container max-w-350 mx-auto px-8 flex items-center justify-between h-10">
           <div className="flex items-center gap-6">
             <a href="mailto:kanjisl@mail.com.np" className="flex items-center gap-1.5 hover:text-white transition-colors">
@@ -139,10 +139,10 @@ export function Header() {
         <div className="flex items-center gap-3 shrink-0">
           <div className="hidden lg:flex items-center gap-2">
             {/* Social & WhatsApp Integrated directly into quick actions toolbar */}
-            <a href="https://wa.me/9779800000000" target="_blank" rel="noreferrer" className="text-emerald-500 hover:text-emerald-600 transition-colors p-2" title="WhatsApp Chat Bot">
+            <a href="https://wa.me/9779800000000" target="_blank" rel="noreferrer" className="text-secondary hover:text-secondary/80 transition-colors p-2" title="WhatsApp Chat Bot">
               <MessageCircle className="h-5 w-5" />
             </a>
-            <a href="https://facebook.com" target="_blank" rel="noreferrer" className="text-blue-600 hover:text-blue-700 transition-colors p-2 hidden xl:block" title="Facebook">
+            <a href="https://facebook.com" target="_blank" rel="noreferrer" className="text-primary/80 hover:text-primary transition-colors p-2 hidden xl:block" title="Facebook">
               <FaFacebook className="h-5 w-5" />
             </a>
             <Button variant="default" className="font-semibold shadow-md rounded-full px-5" render={<Link href="/admissions/apply" />}>
@@ -210,7 +210,7 @@ export function Header() {
 
                 <div className="pt-6 mt-4 border-t border-zinc-200 dark:border-zinc-800 flex flex-col gap-4">
                   <Button className="w-full rounded-full h-12 text-base font-semibold" render={<Link href="/admissions/apply" />}>Apply Now</Button>
-                  <Button variant="outline" className="w-full rounded-full h-12 gap-2 text-base border-emerald-500/30 text-emerald-600 hover:text-emerald-700 hover:border-emerald-500 hover:bg-emerald-50 dark:hover:bg-emerald-950/30" render={<a href="https://wa.me/9779800000000" target="_blank" rel="noreferrer" />}>
+                  <Button variant="outline" className="w-full rounded-full h-12 gap-2 text-base border-secondary/30 text-secondary hover:text-secondary/80 hover:border-secondary hover:bg-secondary/10 dark:hover:bg-secondary/20" render={<a href="https://wa.me/9779800000000" target="_blank" rel="noreferrer" />}>
                      <MessageCircle className="h-5 w-5" /> WhatsApp Chat
                   </Button>
                   {/* Additional Mobile Social Links */}

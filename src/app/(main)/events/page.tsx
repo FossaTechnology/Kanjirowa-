@@ -49,9 +49,9 @@ const upcomingEvents = [
 
 export default function EventsPage() {
   return (
-    <div className="min-h-screen bg-zinc-50 pb-20">
+    <div className="min-h-screen bg-white pb-20">
       {/* Header Banner */}
-      <div className="bg-slate-950 py-16 relative overflow-hidden">
+      <div className="bg-primary py-16 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M0%200h20v20H0z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.3%22%2F%3E%3C%2Fsvg%3E')]" />
         <div className="container max-w-6xl mx-auto px-6 relative z-10 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 font-heading">Academic Calendar & Events</h1>
@@ -66,24 +66,24 @@ export default function EventsPage() {
           
           {/* Main Events List */}
           <div className="lg:col-span-2 space-y-8">
-            <h2 className="text-2xl font-bold text-blue-900 border-b-2 border-blue-800 pb-2 inline-block font-heading mb-4">
+            <h2 className="text-2xl font-bold text-primary border-b-2 border-primary pb-2 inline-block font-heading mb-4">
               Upcoming Events
             </h2>
             
             {upcomingEvents.map((event) => (
               <div key={event.id} className="bg-white rounded-xl shadow-md overflow-hidden border border-zinc-100 flex flex-col md:flex-row group hover:shadow-lg transition-shadow">
                 <div className="md:w-1/3 relative h-48 md:h-auto">
-                  <div className="absolute top-4 left-4 z-10 bg-red-700 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider shadow-md">
+                  <div className="absolute top-4 left-4 z-10 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider shadow-md">
                     {event.category}
                   </div>
                   <img src={event.image} alt={event.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="p-6 md:w-2/3 flex flex-col justify-center">
-                  <h3 className="text-xl font-bold text-zinc-900 mb-2 group-hover:text-blue-900 transition-colors">{event.title}</h3>
+                  <h3 className="text-xl font-bold text-primary mb-2 group-hover:text-primary transition-colors">{event.title}</h3>
                   <div className="space-y-2 mb-4">
                     <div className="flex items-center text-sm text-zinc-500 gap-2">
-                      <CalendarIcon className="w-4 h-4 text-blue-600" />
-                      <span className="font-medium text-blue-800">{event.date}</span>
+                      <CalendarIcon className="w-4 h-4 text-primary/80" />
+                      <span className="font-medium text-primary">{event.date}</span>
                     </div>
                     <div className="flex items-center text-sm text-zinc-500 gap-2">
                       <Clock className="w-4 h-4 text-zinc-400" />
@@ -98,7 +98,7 @@ export default function EventsPage() {
                     {event.excerpt}
                   </p>
                   <div className="mt-auto">
-                    <Link href="#" className="inline-flex items-center text-sm font-bold text-red-700 hover:text-red-800 transition-colors">
+                    <Link href="#" className="inline-flex items-center text-sm font-bold text-secondary hover:text-secondary transition-colors">
                       Read Details <ArrowRight className="ml-1 w-4 h-4" />
                     </Link>
                   </div>
@@ -107,7 +107,7 @@ export default function EventsPage() {
             ))}
 
             <div className="flex justify-center pt-8">
-              <Button variant="outline" className="border-blue-900 text-blue-900 hover:bg-blue-900 hover:text-white transition-colors">
+              <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-white transition-colors">
                 Load More Events
               </Button>
             </div>
@@ -118,35 +118,35 @@ export default function EventsPage() {
             
             {/* Quick Calendar */}
             <div className="bg-white rounded-xl shadow-md border border-zinc-100 p-6">
-              <h3 className="text-lg font-bold text-blue-900 mb-6 font-heading border-b border-zinc-100 pb-3">At A Glance</h3>
+              <h3 className="text-lg font-bold text-primary mb-6 font-heading border-b border-zinc-100 pb-3">At A Glance</h3>
               <ul className="space-y-4">
-                <li className="flex gap-4 items-start border-l-2 border-blue-800 pl-4">
+                <li className="flex gap-4 items-start border-l-2 border-primary pl-4">
                   <div className="w-12 text-center shrink-0">
-                    <span className="block text-xs font-bold text-red-700 uppercase">Aug</span>
-                    <span className="block text-xl font-bold text-zinc-900">15</span>
+                    <span className="block text-xs font-bold text-secondary uppercase">Aug</span>
+                    <span className="block text-xl font-bold text-primary">15</span>
                   </div>
                   <div>
-                    <h4 className="font-bold text-zinc-800 text-sm">Annual Sports Meet</h4>
+                    <h4 className="font-bold text-primary text-sm">Annual Sports Meet</h4>
                     <p className="text-xs text-zinc-500">Dasharath Rangasala</p>
                   </div>
                 </li>
-                <li className="flex gap-4 items-start border-l-2 border-blue-800 pl-4">
+                <li className="flex gap-4 items-start border-l-2 border-primary pl-4">
                   <div className="w-12 text-center shrink-0">
-                    <span className="block text-xs font-bold text-red-700 uppercase">Sep</span>
-                    <span className="block text-xl font-bold text-zinc-900">05</span>
+                    <span className="block text-xs font-bold text-secondary uppercase">Sep</span>
+                    <span className="block text-xl font-bold text-primary">05</span>
                   </div>
                   <div>
-                    <h4 className="font-bold text-zinc-800 text-sm">Science & Innovation Fair</h4>
+                    <h4 className="font-bold text-primary text-sm">Science & Innovation Fair</h4>
                     <p className="text-xs text-zinc-500">Kanjirowa Main Hall</p>
                   </div>
                 </li>
-                <li className="flex gap-4 items-start border-l-2 border-blue-800 pl-4">
+                <li className="flex gap-4 items-start border-l-2 border-primary pl-4">
                   <div className="w-12 text-center shrink-0">
-                    <span className="block text-xs font-bold text-red-700 uppercase">Sep</span>
-                    <span className="block text-xl font-bold text-zinc-900">20</span>
+                    <span className="block text-xs font-bold text-secondary uppercase">Sep</span>
+                    <span className="block text-xl font-bold text-primary">20</span>
                   </div>
                   <div>
-                    <h4 className="font-bold text-zinc-800 text-sm">Parent-Teacher Meeting</h4>
+                    <h4 className="font-bold text-primary text-sm">Parent-Teacher Meeting</h4>
                     <p className="text-xs text-zinc-500">Term 1 Review</p>
                   </div>
                 </li>
@@ -164,15 +164,15 @@ export default function EventsPage() {
             </div>
 
             {/* Academic Calendar Download */}
-            <div className="bg-slate-950 rounded-xl shadow-lg p-8 text-center relative overflow-hidden">
+            <div className="bg-primary rounded-xl shadow-lg p-8 text-center relative overflow-hidden">
               <div className="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M0%200h20v20H0z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.3%22%2F%3E%3C%2Fsvg%3E')]" />
               <div className="relative z-10 text-white">
-                <CalendarIcon className="w-12 h-12 mx-auto mb-4 text-blue-600" />
+                <CalendarIcon className="w-12 h-12 mx-auto mb-4 text-primary/80" />
                 <h3 className="text-xl font-bold font-heading mb-2">2026-2027 Calendar</h3>
                 <p className="text-sm text-white/70 mb-6">
                   Download the full academic calendar for the current school year, including all holidays and exam schedules.
                 </p>
-                <Button className="w-full bg-red-700 hover:bg-red-800 text-white">
+                <Button className="w-full bg-secondary hover:bg-secondary text-white">
                   Download PDF
                 </Button>
               </div>

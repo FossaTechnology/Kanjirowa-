@@ -155,7 +155,7 @@ export default function Home() {
             </h1>
             <Button
               size="lg"
-              className="h-14 px-8 text-base font-semibold bg-white text-blue-900 hover:bg-zinc-50 border-0 border-l-[6px] border-l-red-700 rounded-none shadow-xl hover:shadow-[0_0_30px_rgba(185,28,28,0.3)] transition-all duration-300 transform"
+              className="h-14 px-8 text-base font-semibold bg-white text-primary hover:bg-white border-0 border-l-[6px] border-l-secondary rounded-none shadow-xl shadow-secondary/30 transition-all duration-300 transform"
               render={<Link href={heroSlides[currentSlide].cta.href} />}
             >
               {heroSlides[currentSlide].cta.label}
@@ -199,12 +199,12 @@ export default function Home() {
         <div className="container max-w-350 mx-auto">
           <div className="bg-white rounded-lg shadow-xl grid grid-cols-2 lg:grid-cols-4 divide-x divide-zinc-100">
             {featureStrip.map((f, i) => (
-              <div key={i} className="flex items-center gap-4 p-6 lg:p-8 group hover:bg-zinc-50 transition-colors first:rounded-l-lg last:rounded-r-lg">
-                <div className="h-14 w-14 rounded-full bg-blue-50 text-blue-900 flex items-center justify-center shrink-0 group-hover:bg-blue-900 group-hover:text-white transition-colors">
+              <div key={i} className="flex items-center gap-4 p-6 lg:p-8 group hover:bg-white transition-colors first:rounded-l-lg last:rounded-r-lg">
+                <div className="h-14 w-14 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
                   <f.icon className="h-6 w-6" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-sm lg:text-base text-zinc-900">{f.title}</h3>
+                  <h3 className="font-bold text-sm lg:text-base text-primary">{f.title}</h3>
                   <p className="text-xs lg:text-sm text-zinc-500">{f.desc}</p>
                 </div>
               </div>
@@ -218,7 +218,7 @@ export default function Home() {
         <div className="container max-w-350 mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-5 overflow-hidden rounded-xl shadow-2xl">
             {/* Left Image Panel */}
-            <div className="lg:col-span-3 relative min-h-87.5 lg:min-h-112.5 bg-zinc-100">
+            <div className="lg:col-span-3 relative min-h-87.5 lg:min-h-112.5 bg-muted">
               <img
                 src="/addmission-open.png"
                 alt="Admission counselor at Kanjirowa"
@@ -233,7 +233,7 @@ export default function Home() {
                 <h2 className="text-3xl lg:text-4xl font-bold mb-4 font-heading">
                   Apply for Admission
                 </h2>
-                <p className="text-red-700 font-semibold mb-4 text-lg">
+                <p className="text-secondary font-semibold mb-4 text-lg">
                   2026-2027 applications are now open
                 </p>
                 <p className="text-white/80 mb-8 text-base leading-relaxed">
@@ -241,7 +241,7 @@ export default function Home() {
                 </p>
                 <Button
                   size="lg"
-                  className="h-14 px-10 text-base font-bold bg-red-700 hover:bg-red-800 text-white border-0 rounded-sm shadow-lg transition-transform hover:scale-105"
+                  className="h-14 px-10 text-base font-bold bg-secondary hover:bg-secondary text-white border-0 rounded-sm shadow-lg transition-transform hover:scale-105"
                   render={<Link href="/admissions/apply" />}
                 >
                   Apply Now
@@ -253,7 +253,7 @@ export default function Home() {
       </section>
 
       {/* ═══════════ SECTION 4: ABOUT OUR SCHOOL ═══════════ */}
-      <section className="relative w-full py-24 bg-slate-950 overflow-hidden">
+      <section className="relative w-full py-24 bg-primary overflow-hidden">
         {/* Decorative bg */}
         <div className="absolute inset-0 opacity-5">
           <img src="/hero-1.png" alt="" className="w-full h-full object-cover" />
@@ -265,7 +265,7 @@ export default function Home() {
                 <img src="/fevicon.png" alt="Kanjirowa crest" className="h-10 w-10 object-contain" />
                 <span className="text-white/70 font-medium tracking-wide text-lg">Kanjirowa National Secondary School</span>
               </div>
-              <h2 className="text-3xl lg:text-4xl font-bold text-blue-600 mb-6 font-heading">
+              <h2 className="text-3xl lg:text-4xl font-bold text-primary/80 mb-6 font-heading">
                 About Our School
               </h2>
             </div>
@@ -278,7 +278,7 @@ export default function Home() {
               </p>
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 text-white font-bold text-lg hover:text-blue-600 transition-colors group"
+                className="inline-flex items-center gap-2 text-white font-bold text-lg hover:text-primary/80 transition-colors group"
               >
                 Read More <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </Link>
@@ -288,7 +288,7 @@ export default function Home() {
       </section>
 
       {/* ═══════════ SECTION 5: SERVICES GRID ═══════════ */}
-      <section className="w-full py-24 bg-zinc-50">
+      <section className="w-full py-24 bg-white">
         <div className="container max-w-350 mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {services.map((s, i) => (
@@ -296,16 +296,16 @@ export default function Home() {
                 key={i}
                 className="group bg-white p-8 rounded-xl border border-zinc-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
               >
-                <div className="h-16 w-16 rounded-xl bg-blue-50 text-blue-900 flex items-center justify-center mb-6 group-hover:bg-blue-900 group-hover:text-white transition-colors">
+                <div className="h-16 w-16 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
                   <s.icon className="h-7 w-7" />
                 </div>
-                <h3 className="text-xl font-bold text-zinc-900 mb-3">{s.title}</h3>
+                <h3 className="text-xl font-bold text-primary mb-3">{s.title}</h3>
                 <p className="text-zinc-500 text-sm leading-relaxed mb-6">
                   {s.desc}
                 </p>
                 <Link
                   href={s.href}
-                  className="inline-flex items-center text-sm font-semibold text-blue-800 hover:text-blue-900 group-hover:underline transition-colors"
+                  className="inline-flex items-center text-sm font-semibold text-primary hover:text-primary group-hover:underline transition-colors"
                 >
                   Learn More
                 </Link>
@@ -316,14 +316,14 @@ export default function Home() {
       </section>
 
       {/* ═══════════ SECTION 6: WHY CHOOSE KANJIROWA ═══════════ */}
-      <section className="relative w-full py-24 bg-slate-950 overflow-hidden">
+      <section className="relative w-full py-24 bg-primary overflow-hidden">
         <div className="absolute inset-0 opacity-5">
           <img src="/hero-2.png" alt="" className="w-full h-full object-cover" />
         </div>
         <div className="relative z-10 container max-w-350 mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4 font-heading">
-              Why Choose <span className="text-blue-600">Kanjirowa?</span>
+              Why Choose <span className="text-primary/80">Kanjirowa?</span>
             </h2>
             <p className="text-white/60 max-w-2xl mx-auto text-lg">
               Our commitment to excellence extends beyond academics. We build character, nurture talent, and prepare students for a rapidly changing world.
@@ -335,7 +335,7 @@ export default function Home() {
                 key={i}
                 className="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-all duration-300"
               >
-                <div className="h-14 w-14 rounded-xl bg-blue-800/20 text-blue-400 flex items-center justify-center mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+                <div className="h-14 w-14 rounded-xl bg-primary/20 text-primary/80 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
                   <item.icon className="h-7 w-7" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">{item.title}</h3>
@@ -346,19 +346,38 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ═══════════ SECTION 6.5: COLLABORATIVE PARTNERS ═══════════ */}
+      <section className="w-full py-16 bg-white overflow-hidden">
+        <div className="container max-w-7xl mx-auto px-6">
+          <div className="mb-12">
+            <h2 className="text-2xl md:text-3xl font-bold text-primary font-heading mb-3">
+              Our Collaborative Partners
+            </h2>
+            <div className="w-24 h-1 bg-secondary"></div>
+          </div>
+          
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 items-center justify-items-center opacity-90">
+            <img src="/collabration/one.png" alt="Collaborative Partner 1" className="h-16 md:h-24 w-auto object-contain hover:scale-105 transition-transform duration-300" />
+            <img src="/collabration/two.png" alt="Collaborative Partner 2" className="h-16 md:h-24 w-auto object-contain hover:scale-105 transition-transform duration-300" />
+            <img src="/collabration/three.jpg" alt="Collaborative Partner 3" className="h-20 md:h-28 w-auto object-contain hover:scale-105 transition-transform duration-300" />
+            <img src="/collabration/four.png" alt="Collaborative Partner 4" className="h-16 md:h-24 w-auto object-contain hover:scale-105 transition-transform duration-300" />
+          </div>
+        </div>
+      </section>
+
       {/* ═══════════ SECTION 7: VIDEO TOUR ═══════════ */}
-      <section className="relative w-full py-32 bg-zinc-900 border-t-4 border-blue-600">
+      <section className="relative w-full py-32 bg-primary border-t-4 border-primary">
         <div className="absolute inset-0 z-0">
           <img src="/two.jpg" alt="Campus Tour" className="w-full h-full object-cover object-center opacity-40 grayscale" />
           <div className="absolute inset-0 bg-linear-to-t from-black via-black/60 to-black/40 mix-blend-multiply"></div>
         </div>
         
         <div className="relative z-10 container max-w-4xl mx-auto px-6 text-center text-white flex flex-col items-center justify-center h-full">
-           <a href="#video-tour" className="w-20 h-20 rounded-full border-2 border-white/80 hover:border-white hover:scale-110 flex items-center justify-center transition-all duration-300 group shadow-[0_0_30px_rgba(30,136,229,0.3)] mb-8">
+           <a href="#video-tour" className="w-20 h-20 rounded-full border-2 border-white/80 hover:border-white hover:scale-110 flex items-center justify-center transition-all duration-300 group shadow-[0_0_30px_var(--primary)] mb-8">
               <Play className="w-8 h-8 text-white fill-transparent group-hover:fill-white transition-colors ml-1" />
            </a>
            <h2 className="text-4xl md:text-5xl font-bold font-heading mb-6 tracking-tight text-white drop-shadow-lg">
-             Video Tour in <span className="text-blue-400">Kanjirowa</span>
+             Video Tour in <span className="text-secondary">Kanjirowa</span>
            </h2>
            <p className="text-white/80 text-lg md:text-xl font-medium max-w-3xl mx-auto leading-relaxed drop-shadow-md">
              Take a tour in Kanjirowa and you will find the most enriching learning environment in the state. The video will take you to every vibrant place in this school.
@@ -367,7 +386,7 @@ export default function Home() {
       </section>
 
       {/* ═══════════ SECTION 8: STATS BAR ═══════════ */}
-      <section className="w-full py-16 bg-blue-800">
+      <section className="w-full py-16 bg-primary">
         <div className="container max-w-350 mx-auto px-6">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             {[
@@ -386,16 +405,16 @@ export default function Home() {
       </section>
 
       {/* ═══════════ SECTION 8: NEWS, NOTIFICATIONS & EVENTS ═══════════ */}
-      <section className="w-full py-24 bg-zinc-50 border-t border-zinc-100">
+      <section className="w-full py-24 bg-white border-t border-zinc-100">
         <div className="container max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-zinc-200 pb-6">
             <div>
-              <p className="text-red-700 font-bold tracking-widest uppercase text-sm mb-2">Happenings</p>
-              <h2 className="text-3xl lg:text-4xl font-bold text-slate-950 font-heading">
-                News, Notices & <span className="text-blue-600">Events</span>
+              <p className="text-secondary font-bold tracking-widest uppercase text-sm mb-2">Happenings</p>
+              <h2 className="text-3xl lg:text-4xl font-bold text-primary font-heading">
+                News, Notices & <span className="text-primary/80">Events</span>
               </h2>
             </div>
-            <Link href="/news" className="hidden md:inline-flex items-center text-blue-800 font-bold text-sm hover:text-blue-900 group">
+            <Link href="/news" className="hidden md:inline-flex items-center text-primary font-bold text-sm hover:text-primary group">
               View All Campus Updates <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
@@ -405,41 +424,41 @@ export default function Home() {
             {/* Notifications Column */}
             <div className="bg-white rounded-2xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-zinc-100 flex flex-col h-full hover:-translate-y-1 transition-transform duration-300">
                <div className="flex items-center gap-3 mb-8">
-                 <div className="w-10 h-10 rounded-full bg-red-50 text-red-700 flex items-center justify-center shrink-0">
+                 <div className="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
                     <Bell className="w-5 h-5" />
                  </div>
-                 <h3 className="text-2xl font-bold text-slate-950 font-heading">Notices</h3>
+                 <h3 className="text-2xl font-bold text-primary font-heading">Notices</h3>
                </div>
                
                <div className="space-y-6 grow">
                   <Link href="/notifications" className="block group">
-                     <span className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider font-bold bg-red-50 text-red-700 mb-3">
-                        <span className="w-1.5 h-1.5 rounded-full bg-red-700 animate-pulse"></span> Urgent
+                     <span className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider font-bold bg-secondary/10 text-secondary mb-3">
+                        <span className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span> Urgent
                      </span>
-                     <p className="text-zinc-800 font-medium group-hover:text-blue-600 transition-colors leading-relaxed line-clamp-3">
+                     <p className="text-primary font-medium group-hover:text-primary/80 transition-colors leading-relaxed line-clamp-3">
                         Walk in interview for teaching positions. Kanjirowa National School needs qualified and experienced teachers for various departments.
                      </p>
                   </Link>
-                  <div className="w-full h-px bg-zinc-100"></div>
+                  <div className="w-full h-px bg-muted"></div>
                   <Link href="/notifications" className="block group">
-                     <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider font-bold bg-zinc-100 text-zinc-600 mb-3">
+                     <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider font-bold bg-muted text-zinc-600 mb-3">
                         General
                      </span>
-                     <p className="text-zinc-800 font-medium group-hover:text-blue-600 transition-colors leading-relaxed line-clamp-3">
+                     <p className="text-primary font-medium group-hover:text-primary/80 transition-colors leading-relaxed line-clamp-3">
                         FIRST MIDTERM / ASSESSMENT RESULTS AND PTM. Dear Parents, please be informed about the upcoming parent-teacher meeting.
                      </p>
                   </Link>
-                  <div className="w-full h-px bg-zinc-100"></div>
+                  <div className="w-full h-px bg-muted"></div>
                   <Link href="/notifications" className="block group">
-                     <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider font-bold bg-zinc-100 text-zinc-600 mb-3">
+                     <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider font-bold bg-muted text-zinc-600 mb-3">
                         Administrative
                      </span>
-                     <p className="text-zinc-800 font-medium group-hover:text-blue-600 transition-colors leading-relaxed line-clamp-3">
+                     <p className="text-primary font-medium group-hover:text-primary/80 transition-colors leading-relaxed line-clamp-3">
                         School Open on 14 & 15 Jestha 2083. Regular classes will resume as per the standard schedule.
                      </p>
                   </Link>
                </div>
-               <Link href="/notifications" className="inline-flex items-center mt-8 text-sm font-bold text-blue-800 hover:text-blue-900">
+               <Link href="/notifications" className="inline-flex items-center mt-8 text-sm font-bold text-primary hover:text-primary">
                   All Notices <ExternalLink className="ml-1.5 w-4 h-4" />
                </Link>
             </div>
@@ -447,49 +466,49 @@ export default function Home() {
             {/* News Column */}
             <div className="bg-white rounded-2xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-zinc-100 flex flex-col h-full hover:-translate-y-1 transition-transform duration-300">
                <div className="flex items-center gap-3 mb-8">
-                 <div className="w-10 h-10 rounded-full bg-blue-50 text-blue-800 flex items-center justify-center shrink-0">
+                 <div className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
                     <Newspaper className="w-5 h-5" />
                  </div>
-                 <h3 className="text-2xl font-bold text-slate-950 font-heading">Latest News</h3>
+                 <h3 className="text-2xl font-bold text-primary font-heading">Latest News</h3>
                </div>
                
                <div className="space-y-6 grow">
                   <Link href="/news" className="group flex flex-col sm:flex-row gap-5 items-start">
-                     <div className="w-full sm:w-28 h-24 rounded-lg bg-zinc-100 overflow-hidden shrink-0 relative">
+                     <div className="w-full sm:w-28 h-24 rounded-lg bg-muted overflow-hidden shrink-0 relative">
                         <img src="/hero-1.png" alt="News" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                         <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                      </div>
                      <div className="flex-1">
-                        <p className="text-[10px] font-bold tracking-wider text-blue-600 uppercase mb-1.5">Academics</p>
-                        <p className="text-zinc-900 font-bold group-hover:text-blue-800 transition-colors leading-snug line-clamp-2">
+                        <p className="text-[10px] font-bold tracking-wider text-primary/80 uppercase mb-1.5">Academics</p>
+                        <p className="text-primary font-bold group-hover:text-primary transition-colors leading-snug line-clamp-2">
                            Admission Inquiries 2083 (Grade 1 to 10) Now Open
                         </p>
                         <p className="text-[11px] font-semibold text-zinc-400 mt-2 uppercase tracking-wider">May 20, 2026</p>
                      </div>
                   </Link>
-                  <div className="w-full h-px bg-zinc-100"></div>
+                  <div className="w-full h-px bg-muted"></div>
                   <Link href="/news" className="group flex flex-col sm:flex-row gap-5 items-start">
-                     <div className="w-full sm:w-28 h-24 rounded-lg bg-zinc-100 overflow-hidden shrink-0 relative">
+                     <div className="w-full sm:w-28 h-24 rounded-lg bg-muted overflow-hidden shrink-0 relative">
                         <img src="/hero-2.png" alt="News" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                         <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                      </div>
                      <div className="flex-1">
-                        <p className="text-[10px] font-bold tracking-wider text-blue-600 uppercase mb-1.5">Plus 2</p>
-                        <p className="text-zinc-900 font-bold group-hover:text-blue-800 transition-colors leading-snug line-clamp-2">
+                        <p className="text-[10px] font-bold tracking-wider text-primary/80 uppercase mb-1.5">Plus 2</p>
+                        <p className="text-primary font-bold group-hover:text-primary transition-colors leading-snug line-clamp-2">
                            Admission Inquiries FOR PLUS 2 2083
                         </p>
                         <p className="text-[11px] font-semibold text-zinc-400 mt-2 uppercase tracking-wider">May 15, 2026</p>
                      </div>
                   </Link>
                </div>
-               <Link href="/news" className="inline-flex items-center mt-8 text-sm font-bold text-blue-800 hover:text-blue-900">
+               <Link href="/news" className="inline-flex items-center mt-8 text-sm font-bold text-primary hover:text-primary">
                   More News <ExternalLink className="ml-1.5 w-4 h-4" />
                </Link>
             </div>
 
             {/* Featured Events Column (Highlighted) */}
             {/* Featured Events Column (Highlighted) */}
-            <div className="bg-slate-950 rounded-2xl p-8 lg:p-9 shadow-2xl flex flex-col h-full relative overflow-hidden group">
+            <div className="bg-primary rounded-2xl p-8 lg:p-9 shadow-2xl flex flex-col h-full relative overflow-hidden group">
                {/* Decorative background grid */}
                <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2230%22%20height%3D%2230%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M30%200H0v30H0z%22%20fill%3D%22none%22%20stroke%3D%22%231e293b%22%20stroke-width%3D%220.5%22%20stroke-opacity%3D%220.7%22%2F%3E%3C%2Fsvg%3E')] opacity-70" />
                
@@ -504,7 +523,7 @@ export default function Home() {
                   <Link href="/events" className="flex gap-4 items-center bg-white/3 p-5 rounded-xl border border-white/5 hover:border-white/10 transition-colors">
                      <div className="bg-white rounded-lg px-4 py-3 min-w-18 text-center shrink-0">
                         <span className="block text-[11px] font-extrabold uppercase tracking-widest text-[#d32f2f] mb-0.5">Jul</span>
-                        <span className="block text-2xl font-extrabold text-slate-950 leading-none">31</span>
+                        <span className="block text-2xl font-extrabold text-primary leading-none">31</span>
                      </div>
                      <div className="flex-1">
                         <p className="text-white font-bold text-base leading-snug mb-1.5">First Term Examination Ends</p>
@@ -517,7 +536,7 @@ export default function Home() {
                   <Link href="/events" className="flex gap-4 items-center bg-white/3 p-5 rounded-xl border border-white/5 hover:border-white/10 transition-colors">
                      <div className="bg-white rounded-lg px-4 py-3 min-w-18 text-center shrink-0">
                         <span className="block text-[11px] font-extrabold uppercase tracking-widest text-[#d32f2f] mb-0.5">Aug</span>
-                        <span className="block text-2xl font-extrabold text-slate-950 leading-none">15</span>
+                        <span className="block text-2xl font-extrabold text-primary leading-none">15</span>
                      </div>
                      <div className="flex-1">
                         <p className="text-white font-bold text-base leading-snug mb-1.5">Annual Sports Meet 2026</p>
@@ -528,7 +547,7 @@ export default function Home() {
                   </Link>
                </div>
                
-               <Link href="/events" className="relative z-10 inline-flex items-center mt-10 text-[15px] font-bold text-blue-500 hover:text-blue-400 transition-colors">
+               <Link href="/events" className="relative z-10 inline-flex items-center mt-10 text-[15px] font-bold text-primary/80 hover:text-primary/80 transition-colors">
                   View Full Calendar <ExternalLink className="ml-1.5 w-4 h-4" />
                </Link>
             </div>
@@ -540,7 +559,7 @@ export default function Home() {
       {/* ═══════════ SECTION 9: CTA / SUPPORT STRIP ═══════════ */}
       <section className="w-full py-16 bg-white">
         <div className="container max-w-350 mx-auto px-6 text-center">
-          <h2 className="text-2xl lg:text-3xl font-bold text-zinc-900 mb-4 font-heading">
+          <h2 className="text-2xl lg:text-3xl font-bold text-primary mb-4 font-heading">
             Ready to Begin Your Journey at Kanjirowa?
           </h2>
           <p className="text-zinc-500 max-w-xl mx-auto mb-8">
@@ -549,7 +568,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button
               size="lg"
-              className="h-14 px-10 text-base font-bold bg-red-700 hover:bg-red-800 text-white border-0 rounded-sm shadow-lg"
+              className="h-14 px-10 text-base font-bold bg-secondary hover:bg-secondary text-white border-0 rounded-sm shadow-lg"
               render={<Link href="/admissions/apply" />}
             >
               Apply for Admission <ArrowRight className="ml-2 h-5 w-5" />
@@ -557,7 +576,7 @@ export default function Home() {
             <Button
               size="lg"
               variant="outline"
-              className="h-14 px-10 text-base font-semibold border-blue-900 text-blue-900 hover:bg-blue-50 rounded-sm"
+              className="h-14 px-10 text-base font-semibold border-primary text-primary hover:bg-primary/10 rounded-sm"
               render={<Link href="/contact" />}
             >
               Contact Us
