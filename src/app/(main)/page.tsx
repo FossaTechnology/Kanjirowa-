@@ -289,27 +289,48 @@ export default function Home() {
       </section>
 
       {/* ═══════════ SECTION 5: SERVICES GRID ═══════════ */}
-      <section className="w-full py-24 bg-white">
-        <div className="container max-w-350 mx-auto px-6">
+      <section className="relative w-full py-24 bg-zinc-50 overflow-hidden">
+        {/* Decorative Grid Background */}
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2230%22%20height%3D%2230%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M30%200H0v30H0z%22%20fill%3D%22none%22%20stroke%3D%22%23e2e8f0%22%20stroke-width%3D%220.5%22%2F%3E%3C%2Fsvg%3E')] opacity-70" />
+        
+        <div className="container max-w-350 mx-auto px-6 relative z-10">
+          <div className="text-center max-w-2xl mx-auto mb-16">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary tracking-tight mb-4 font-heading">
+              A Foundation for <span className="text-transparent bg-clip-text bg-linear-to-r from-secondary to-orange-500">Excellence</span>
+            </h2>
+            <p className="text-zinc-500 text-lg">
+              Discover the pillars of our educational approach designed to empower every student.
+            </p>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {services.map((s, i) => (
               <div
                 key={i}
-                className="group bg-white p-8 rounded-xl border border-zinc-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+                className="group relative bg-white p-8 lg:p-10 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] transition-all duration-500 hover:-translate-y-1 overflow-hidden border border-zinc-100/50"
               >
-                <div className="h-16 w-16 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
-                  <s.icon className="h-7 w-7" />
+                {/* Decorative top border */}
+                <div className="absolute top-0 left-0 w-full h-1.5 bg-linear-to-r from-primary to-secondary transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500 z-10" />
+                
+                {/* Large Background Icon */}
+                <div className="absolute -right-4 -bottom-4 opacity-[0.03] group-hover:opacity-[0.06] transform group-hover:scale-110 transition-all duration-500 z-0 pointer-events-none">
+                   <s.icon className="w-40 h-40 text-primary" />
                 </div>
-                <h3 className="text-xl lg:text-2xl font-bold tracking-tight text-primary mb-3">{s.title}</h3>
-                <p className="text-primary/70 text-base leading-relaxed mb-6">
-                  {s.desc}
-                </p>
-                <Link
-                  href={s.href}
-                  className="inline-flex items-center text-sm font-semibold text-primary hover:text-primary group-hover:underline transition-colors"
-                >
-                  Learn More
-                </Link>
+                
+                <div className="relative z-10 flex flex-col h-full">
+                  <div className="h-16 w-16 rounded-2xl bg-zinc-50 text-primary flex items-center justify-center mb-8 border border-zinc-100 group-hover:bg-primary group-hover:text-white transition-all duration-500 group-hover:shadow-lg group-hover:shadow-primary/30 group-hover:-translate-y-1">
+                    <s.icon className="h-7 w-7" />
+                  </div>
+                  <h3 className="text-xl lg:text-2xl font-bold tracking-tight text-primary mb-4 font-heading group-hover:text-primary transition-colors">{s.title}</h3>
+                  <p className="text-zinc-500 text-base leading-relaxed mb-8 flex-1">
+                    {s.desc}
+                  </p>
+                  <Link
+                    href={s.href}
+                    className="inline-flex items-center text-[15px] font-bold text-primary group-hover:text-secondary transition-colors mt-auto"
+                  >
+                    Learn More <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1.5 transition-transform duration-300" />
+                  </Link>
+                </div>
               </div>
             ))}
           </div>
@@ -336,11 +357,11 @@ export default function Home() {
                 key={i}
                 className="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-all duration-300"
               >
-                <div className="h-14 w-14 rounded-xl bg-primary/20 text-primary/80 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                <div className="h-14 w-14 rounded-xl bg-white/10 text-secondary flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
                   <item.icon className="h-7 w-7" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">{item.title}</h3>
-                <p className="text-white/60 text-sm leading-relaxed">{item.desc}</p>
+                <p className="text-white/80 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>

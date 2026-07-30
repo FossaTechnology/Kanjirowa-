@@ -88,8 +88,8 @@ export function Header() {
                   <ul className="grid w-100 gap-3 p-4 md:w-150 md:grid-cols-2">
                     <ListItem href="/academics/primary-1-3" title="Primary (1-3)">Foundation learning stages.</ListItem>
                     <ListItem href="/academics/primary-4-5" title="Primary (4-5)">Developmental education.</ListItem>
-                    <ListItem href="/academics/lower-secondary-6-7" title="Lower Secondary (6-7)">Bridging to advanced studies.</ListItem>
-                    <ListItem href="/academics/secondary-8-10" title="Secondary (8-10)">Pre-board preparation.</ListItem>
+                    <ListItem href="/academics/lower-secondary" title="Lower Secondary (6-7)">Bridging to advanced studies.</ListItem>
+                    <ListItem href="/academics/secondary" title="Secondary (8-10)">Pre-board preparation.</ListItem>
                     <ListItem href="/academics/senior-high" title="Senior High (+2)">Specialized higher secondary streams.</ListItem>
                   </ul>
                 </NavigationMenuContent>
@@ -254,8 +254,8 @@ const ListItem = React.forwardRef<
           className
         )}
       >
-        <div className="text-sm font-medium leading-none text-primary group-hover:text-white transition-colors">{title}</div>
-        <div className="line-clamp-2 text-sm leading-snug text-primary/70 mt-1 group-hover:text-white/80 transition-colors">
+        <div className="text-sm font-medium leading-none text-primary group-hover:text-white group-focus:text-white transition-colors">{title}</div>
+        <div className="line-clamp-2 text-sm leading-snug text-primary/70 mt-1 group-hover:text-white/80 group-focus:text-white/80 transition-colors">
           {children}
         </div>
       </NavigationMenuLink>

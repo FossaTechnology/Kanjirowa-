@@ -16,8 +16,16 @@ export default function CatchAllPage({
   const pathParts = resolvedParams.slug;
   const pageTitle = pathParts[pathParts.length - 1]
     .split("-")
-    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(" ");
+    .reduce((acc, curr, i, arr) => {
+      const capitalized = curr.charAt(0).toUpperCase() + curr.slice(1);
+      if (i === 0) return capitalized;
+      
+      // Keep dash between two numbers (e.g. 1-3 instead of 1 3)
+      if (!isNaN(Number(curr)) && !isNaN(Number(arr[i-1]))) {
+        return acc + "-" + curr;
+      }
+      return acc + " " + capitalized;
+    }, "");
 
   const category = pathParts.length > 1 
     ? pathParts[0].charAt(0).toUpperCase() + pathParts[0].slice(1) 
