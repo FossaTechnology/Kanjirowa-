@@ -59,6 +59,13 @@ export function Header() {
           <NavigationMenu>
             <NavigationMenuList>
               
+              {/* HOME */}
+              <NavigationMenuItem>
+                <Link href="/" className={cn(navigationMenuTriggerStyle(), "bg-transparent font-medium")}>
+                  Home
+                </Link>
+              </NavigationMenuItem>
+
               {/* ABOUT */}
               <NavigationMenuItem>
                 <NavigationMenuTrigger className="bg-transparent">About</NavigationMenuTrigger>
@@ -161,6 +168,10 @@ export function Header() {
                 <SheetTitle className="text-start ml-2">App Navigation</SheetTitle>
               </SheetHeader>
               <nav className="flex flex-col gap-5 px-2">
+                
+                <div className="space-y-3">
+                  <Link href="/" className="font-semibold text-lg text-primary block hover:text-primary/80 transition-colors">Home</Link>
+                </div>
                 
                 <div className="space-y-3">
                   <h4 className="font-semibold text-lg text-primary">About</h4>
