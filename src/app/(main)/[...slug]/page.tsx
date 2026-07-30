@@ -27,16 +27,16 @@ export default function CatchAllPage({
     <div className="min-h-screen bg-zinc-50 flex flex-col pt-16">
       
       {/* Header Banner */}
-      <div className="bg-[#0d1b2a] py-16 relative overflow-hidden">
+      <div className="bg-slate-950 py-16 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M0%200h20v20H0z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.3%22%2F%3E%3C%2Fsvg%3E')]" />
         <div className="container max-w-6xl mx-auto px-6 relative z-10">
-          <p className="text-[#1e88e5] font-semibold text-sm uppercase tracking-wider mb-2">{category}</p>
+          <p className="text-blue-600 font-semibold text-sm uppercase tracking-wider mb-2">{category}</p>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 font-heading">{pageTitle}</h1>
         </div>
       </div>
 
       <div className="container max-w-4xl mx-auto px-6 py-20 text-center grow">
-         <div className="w-24 h-24 bg-[#e3f2fd] text-[#0d47a1] rounded-full flex items-center justify-center mx-auto mb-8">
+         <div className="w-24 h-24 bg-blue-50 text-blue-900 rounded-full flex items-center justify-center mx-auto mb-8">
             <Construction className="w-12 h-12" />
          </div>
          <h2 className="text-3xl font-bold text-zinc-900 mb-4 font-heading">Page Under Construction</h2>
@@ -46,10 +46,10 @@ export default function CatchAllPage({
          </p>
          
          <div className="flex justify-center flex-wrap gap-4">
-            <Button size="lg" className="h-12 px-8 bg-[#d32f2f] hover:bg-[#b71c1c] text-white" render={<Link href="/" />}>
+            <Button size="lg" className="h-12 px-8 bg-red-700 hover:bg-red-800 text-white" render={<Link href="/" />}>
               <ArrowLeft className="w-4 h-4 mr-2" /> Back to Homepage
             </Button>
-            <Button size="lg" variant="outline" className="h-12 px-8 border-[#0d47a1] text-[#0d47a1] hover:bg-[#e3f2fd]" render={<Link href="/contact" />}>
+            <Button size="lg" variant="outline" className="h-12 px-8 border-blue-900 text-blue-900 hover:bg-blue-50" render={<Link href="/contact" />}>
               Contact Us for info
             </Button>
          </div>

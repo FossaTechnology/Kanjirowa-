@@ -22,7 +22,7 @@ export function Header() {
   return (
     <>
       {/* Top Contact Bar */}
-      <div className="hidden lg:block w-full bg-[#0d1b2a] text-white/80 text-sm">
+      <div className="hidden lg:block w-full bg-slate-950 text-white/80 text-sm">
         <div className="container max-w-350 mx-auto px-8 flex items-center justify-between h-10">
           <div className="flex items-center gap-6">
             <a href="mailto:kanjisl@mail.com.np" className="flex items-center gap-1.5 hover:text-white transition-colors">

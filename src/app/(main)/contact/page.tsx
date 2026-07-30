@@ -8,7 +8,7 @@ export default function ContactPage() {
     <div className="min-h-screen bg-zinc-50 pb-20">
       
       {/* Header Banner */}
-      <div className="bg-[#0d1b2a] py-16 relative overflow-hidden">
+      <div className="bg-slate-950 py-16 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M0%200h20v20H0z%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.3%22%2F%3E%3C%2Fsvg%3E')]" />
         <div className="container max-w-6xl mx-auto px-6 relative z-10 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 font-heading">Contact Us</h1>
@@ -24,11 +24,11 @@ export default function ContactPage() {
           {/* Contact Information */}
           <div className="lg:col-span-1 space-y-8">
             <div className="bg-white rounded-xl shadow-md p-8 border border-zinc-100">
-              <h2 className="text-2xl font-bold text-[#0d47a1] font-heading mb-6 border-b border-zinc-100 pb-4">Our Details</h2>
+              <h2 className="text-2xl font-bold text-blue-900 font-heading mb-6 border-b border-zinc-100 pb-4">Our Details</h2>
               
               <div className="space-y-6">
                 <div className="flex gap-4">
-                  <div className="w-12 h-12 bg-[#e3f2fd] text-[#0d47a1] rounded-full flex items-center justify-center shrink-0">
+                  <div className="w-12 h-12 bg-blue-50 text-blue-900 rounded-full flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
@@ -38,7 +38,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="w-12 h-12 bg-[#e3f2fd] text-[#0d47a1] rounded-full flex items-center justify-center shrink-0">
+                  <div className="w-12 h-12 bg-blue-50 text-blue-900 rounded-full flex items-center justify-center shrink-0">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
@@ -48,7 +48,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="w-12 h-12 bg-[#e3f2fd] text-[#0d47a1] rounded-full flex items-center justify-center shrink-0">
+                  <div className="w-12 h-12 bg-blue-50 text-blue-900 rounded-full flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -58,7 +58,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="w-12 h-12 bg-[#e3f2fd] text-[#0d47a1] rounded-full flex items-center justify-center shrink-0">
+                  <div className="w-12 h-12 bg-blue-50 text-blue-900 rounded-full flex items-center justify-center shrink-0">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
@@ -73,35 +73,35 @@ export default function ContactPage() {
           {/* Contact Form */}
           <div className="lg:col-span-2">
             <div className="bg-white rounded-xl shadow-md p-8 md:p-12 border border-zinc-100">
-              <h2 className="text-3xl font-bold text-[#0d47a1] font-heading mb-2">Send us a Message</h2>
+              <h2 className="text-3xl font-bold text-blue-900 font-heading mb-2">Send us a Message</h2>
               <p className="text-zinc-500 mb-8">We usually respond within 24 hours.</p>
               
               <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-sm font-semibold text-zinc-700">Your Name <span className="text-red-500">*</span></label>
-                    <input type="text" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-[#0d47a1] focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="Enter your full name" />
+                    <input type="text" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-blue-900 focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="Enter your full name" />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-semibold text-zinc-700">Email Address <span className="text-red-500">*</span></label>
-                    <input type="email" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-[#0d47a1] focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="Enter your email" />
+                    <input type="email" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-blue-900 focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="Enter your email" />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-semibold text-zinc-700">Phone Number</label>
-                    <input type="tel" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-[#0d47a1] focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="Enter your phone number" />
+                    <input type="tel" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-blue-900 focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="Enter your phone number" />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-semibold text-zinc-700">Subject <span className="text-red-500">*</span></label>
-                    <input type="text" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-[#0d47a1] focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="What is this regarding?" />
+                    <input type="text" className="w-full h-12 px-4 rounded-md bg-zinc-50 border border-zinc-200 focus:border-blue-900 focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all" placeholder="What is this regarding?" />
                   </div>
                 </div>
                 
                 <div className="space-y-2">
                   <label className="text-sm font-semibold text-zinc-700">Message <span className="text-red-500">*</span></label>
-                  <textarea className="w-full px-4 py-3 rounded-md bg-zinc-50 border border-zinc-200 focus:border-[#0d47a1] focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all h-32 resize-none" placeholder="Write your message here..."></textarea>
+                  <textarea className="w-full px-4 py-3 rounded-md bg-zinc-50 border border-zinc-200 focus:border-blue-900 focus:ring-1 focus:ring-[#0d47a1] outline-none transition-all h-32 resize-none" placeholder="Write your message here..."></textarea>
                 </div>
 
-                <Button type="submit" size="lg" className="h-12 px-8 bg-[#d32f2f] hover:bg-[#b71c1c] text-white font-bold tracking-wide">
+                <Button type="submit" size="lg" className="h-12 px-8 bg-red-700 hover:bg-red-800 text-white font-bold tracking-wide">
                   Send Message <Send className="ml-2 w-4 h-4" />
                 </Button>
               </form>

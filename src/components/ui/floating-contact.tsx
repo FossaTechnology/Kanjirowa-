@@ -46,7 +46,7 @@ export function FloatingContact() {
         {/* Direct Call Button */}
         <a 
           href="tel:+977015100433"
-          className="w-12 h-12 bg-[#0d47a1] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform relative group"
+          className="w-12 h-12 bg-blue-900 text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform relative group"
           aria-label="Call Directly"
         >
           <Phone className="w-5 h-5" />
@@ -59,7 +59,7 @@ export function FloatingContact() {
       {/* Main Toggle Button */}
       <button 
         onClick={() => setIsOpen(!isOpen)}
-        className="w-14 h-14 bg-[#d32f2f] text-white rounded-full flex items-center justify-center shadow-[0_4px_12px_rgba(211,47,47,0.4)] hover:bg-[#b71c1c] active:scale-95 transition-all duration-300 z-50"
+        className="w-14 h-14 bg-red-700 text-white rounded-full flex items-center justify-center shadow-[0_4px_12px_rgba(185,28,28,0.4)] hover:bg-red-800 active:scale-95 transition-all duration-300 z-50"
         aria-label="Toggle Contact Menu"
       >
         {isOpen ? <X className="w-6 h-6" /> : <MessageCircle className="w-6 h-6" />}
